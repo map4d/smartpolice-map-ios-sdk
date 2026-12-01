@@ -1,0 +1,4 @@
+module SmartpoliceMaps {
+    umbrella header "SmartpoliceMaps.h"
+    export *
+}
